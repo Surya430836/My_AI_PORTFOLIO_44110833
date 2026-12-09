@@ -1,0 +1,70 @@
+date,description,amount,payment_mode,category
+2026-11-01,Parking fee,45,Cash,Travel
+2026-11-01,Rapido bike taxi,50,UPI,
+2026-11-02,Zomato dinner,460,Card,
+2026-11-03,BigBasket groceries,1910,UPI,Food
+2026-11-04,Blinkit vegetables,165,UPI,Food
+2026-11-04,Gas cylinder booking,950,UPI,
+2026-11-05,Auto fare,170,Cash,
+2026-11-05,Metro card recharge,460,UPI,Travel
+2026-11-05,Chai and snacks - tea stall,90,Cash,
+2026-11-06,Zomato dinner,325,Card,Food
+2026-11-06,Cult.fit gym membership,1500,Card,
+2026-11-07,Domino's pizza,580,Card,
+2026-11-07,Uber Eats dinner,560,Card,
+2026-11-07,Chai and snacks - tea stall,50,Cash,
+2026-11-07,Domino's pizza,660,Card,
+2026-11-07,Swiggy order - biryani,375,UPI,
+2026-11-08,BigBasket groceries,1140,UPI,
+2026-11-08,Swiggy order - biryani,410,UPI,
+2026-11-08,Apollo Pharmacy medicines,555,UPI,
+2026-11-09,Hathway broadband,799,Card,
+2026-11-09,Amazon - kitchen items,390,Card,
+2026-11-09,Dental checkup,1075,Cash,
+2026-11-09,Myntra refund - returned shirt,-1299,UPI,
+2026-11-10,Uber ride to office,375,UPI,Travel
+2026-11-11,Metro card recharge,325,UPI,
+2026-11-11,Rapido bike taxi,100,UPI,Travel
+2026-11-11,Local restaurant lunch,310,Cash,
+2026-11-12,Cash given to friend,800,Cash,Other
+2026-11-12,Zomato dinner,515,Card,
+2026-11-13,Uber ride to office,175,UPI,
+2026-11-13,Reliance Trends clothes,750,UPI,Shopping
+2026-11-14,House rent,9000,UPI,Bills
+2026-11-15,Metro card recharge,450,UPI,Travel
+2026-11-15,Dental checkup,865,Cash,
+2026-11-16,Swiggy order - biryani,310,UPI,
+2026-11-16,Amazon - running shoes,2160,Card,
+2026-11-16,Lab test - blood work,440,UPI,Health
+2026-11-16,Spotify premium,119,UPI,
+2026-11-16,Temple donation,250,Cash,Other
+2026-11-16,Cafe Coffee Day,280,Card,
+2026-11-17,Reliance Trends clothes,635,UPI,
+2026-11-19,Zomato refund - wrong order,-320,UPI,
+2026-11-20,BigBasket groceries,1565,UPI,Food
+2026-11-20,IRCTC train ticket,455,Card,
+2026-11-21,Blinkit vegetables,255,UPI,
+2026-11-22,Amazon - kitchen items,675,Card,
+2026-11-22,Amazon - kitchen items,870,Card,
+2026-11-22,Domino's pizza,745,Card,
+2026-11-22,Swiggy order - biryani,430,UPI,
+2026-11-23,Cash given to friend,425,Cash,
+2026-11-23,Decathlon sports gear,755,Card,
+2026-11-25,Apollo Pharmacy medicines,170,UPI,
+2026-11-25,Cash given to friend,275,Cash,Other
+2026-11-25,Amazon Pharmacy order,480,Card,
+2026-11-26,Parking fee,60,Cash,
+2026-11-26,Parking fee,60,Cash,
+2026-11-27,Airtel postpaid bill,599,UPI,Bills
+2026-11-27,Swiggy Instamart groceries,640,UPI,
+2026-11-28,Bakery - cake and bread,210,Cash,Food
+2026-11-29,Amazon - running shoes,1535,Card,
+2026-11-29,Zomato dinner,585,Card,
+2026-11-29,PVR movie tickets,410,Card,
+2026-11-29,Uber ride to office,200,UPI,Travel
+2026-11-29,TNEB electricity bill,1340,UPI,
+2026-11-30,Netflix subscription,649,Card,Bills
+2026-11-30,BigBasket groceries,1680,UPI,
+2026-11-30,Swiggy Instamart snacks,310,UPI,
+2026-11-30,Petrol - HP pump,510,Card,
+2026-11-30,PVR movie tickets,350,Card,
